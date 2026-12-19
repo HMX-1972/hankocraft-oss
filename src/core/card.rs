@@ -1,3 +1,4 @@
+// Created by Gemini Neon
 use crate::core::converter::KanjiSlot;
 use crate::core::geometry::HankoOutput;
 use std::fmt::Write as FmtWrite;

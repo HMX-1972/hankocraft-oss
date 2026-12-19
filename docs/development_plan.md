@@ -1,3 +1,5 @@
+> **Created by Gemini Neon** — 本開発計画書は Gemini Neon により作成されました。
+
 # 日本語おみやげハンコ 3Dプリントデータ生成アプリ 開発計画書
 
 本計画書は [specification.md](file:///C:/Users/hideo/.gemini/antigravity/scratch/hanko-maker/docs/specification.md) に基づき、リスクの高い技術要素から段階的に検証・実装し、最終的に単一実行ファイル（`.exe`）として完成させるための手順を定める。

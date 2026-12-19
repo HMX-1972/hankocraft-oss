@@ -1,3 +1,5 @@
+> **Created by Gemini Neon** — 本アプリケーションおよびドキュメントは Gemini Neon により作成されました。
+
 # HankoCraft — Japanese Souvenir Hanko 3D STL / 3MF Generator
 
 **HankoCraft** is a standalone, 100% offline desktop application written in Rust that turns alphabet/romaji names into **Japanese Kanji (Ateji with meanings), Katakana, or Hiragana** and generates **watertight 3D-printable Hanko (Japanese name stamp) files (STL / Multi-Color 3MF)** plus printable souvenir meaning cards (SVG).

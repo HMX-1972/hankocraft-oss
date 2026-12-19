@@ -1,3 +1,5 @@
+> **Created by Gemini Neon** — 本レポートは Gemini Neon により作成されました。
+
 # HankoCraft ライセンスおよびパテント（特許）調査レポート
 
 - **調査対象**: `hanko-maker`（Windows 64bit 単一実行ファイル `hanko-maker.exe`）

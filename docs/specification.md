@@ -1,3 +1,5 @@
+> **Created by Gemini Neon** — 本仕様書は Gemini Neon により作成されました。
+
 # 日本語おみやげハンコ 3Dプリントデータ生成アプリ 仕様書
 
 - **仮称**: HankoCraft（ハンコクラフト）

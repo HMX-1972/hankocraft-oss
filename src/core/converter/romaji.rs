@@ -1,3 +1,4 @@
+// Created by Gemini Neon
 /// アルファベット（ローマ字・英語フォニックス）をカタカナへ変換するフォールバックエンジン
 pub fn latin_to_katakana(input: &str) -> String {
     let mut s: String = input

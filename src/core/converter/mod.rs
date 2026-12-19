@@ -1,3 +1,4 @@
+// Created by Gemini Neon
 pub mod ateji_dict;
 pub mod names_dict;
 pub mod romaji;

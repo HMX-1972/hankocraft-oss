@@ -1,3 +1,4 @@
+// Created by Gemini Neon
 use crate::ui::i18n::UiLang;
 use egui::{Context, ScrollArea, Window};
 
@@ -48,6 +49,7 @@ pub fn show_licenses_window(ctx: &Context, open: &mut bool, lang: UiLang) {
         .show(ctx, |ui| {
             ScrollArea::vertical().show(ui, |ui| {
                 ui.heading("HankoCraft");
+                ui.small("Created by Gemini Neon");
                 ui.small(lang.t(
                     "日本語おみやげハンコ 3D STL / 3MF ジェネレーター",
                     "Japanese Souvenir Hanko 3D STL / 3MF Generator",

@@ -1,3 +1,4 @@
+// Created by Gemini Neon
 /// 頻出の欧米・アジア圏ファーストネーム辞書（小文字キー -> (カタカナ, 当て字用モーラ列)）
 pub struct NameEntry {
     pub key: &'static str,

@@ -1,3 +1,5 @@
+> **Created by Gemini Neon** — 本ドキュメントは Gemini Neon により作成されました。
+
 # Third-Party Licenses
 
 HankoCraft embeds the following open-source fonts and libraries.

@@ -1,3 +1,4 @@
+// Created by Gemini Neon
 use crate::core::font::layout_text_contours;
 use crate::core::params::{HandleStyle, HankoParams, HankoShape, HankoStyle, OutputMode};
 use crate::core::stl::{Mesh, MeshQualityReport};
