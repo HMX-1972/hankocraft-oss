@@ -1,0 +1,19 @@
+[package]
+name = "hanko-maker"
+version = "0.1.0"
+edition = "2024"
+description = "Japanese Souvenir Hanko (Stamp) 3D Print STL Generator"
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+ttf-parser = "0.25"
+i_overlay = "4.0"
+earcutr = "0.5"
+rfd = "0.15"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
