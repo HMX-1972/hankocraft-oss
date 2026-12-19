@@ -10,6 +10,7 @@ use crate::core::{
     ColorSplitMode, FontChoice, HandleStyle, HankoOutput, HankoParams, HankoShape, HankoStyle,
     KanjiSlot, NameSuggestions, OutputMode, TextDirection, ThreeMfPart, ICON_PALETTE,
 };
+use crate::ui::app_icon::build_hanko_app_icon;
 use crate::ui::i18n::UiLang;
 use crate::ui::licenses::show_licenses_window;
 use crate::ui::preview::{
@@ -22,6 +23,7 @@ fn main() -> eframe::Result<()> {
     let options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
             .with_title("HankoCraft — Japanese Souvenir Hanko 3D Generator")
+            .with_icon(std::sync::Arc::new(build_hanko_app_icon()))
             .with_inner_size([1260.0, 840.0])
             .with_min_inner_size([920.0, 640.0]),
         ..Default::default()

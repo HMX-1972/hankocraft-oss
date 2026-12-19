@@ -6,6 +6,20 @@
 
 日本語のおみやげハンコ（印鑑・スタンプ）の 3Dプリント用データ（STL / マルチカラー 3MF）と、当て字の意味を添えたおみやげカード（SVG）を**完全オフライン・単一実行ファイル**で作成できるデスクトップアプリです。
 
+![HankoCraft Main Screen — Circle Hanko with Kanji Suggestions and 3D Preview](docs/images/hero_circle_ja.jpg)
+
+---
+
+## Screenshots / 画面イメージ
+
+| Square Hanko + Icon (`絵美莉★`) / 角印＋絵文字アイコン | Bilingual English UI (`Alex` → `明烈駆駿`) / 英語UIモード |
+| :---: | :---: |
+| ![Square Hanko with Icon](docs/images/square_icon_ja.jpg) | ![English UI Mode](docs/images/english_ui_alex.jpg) |
+
+| 3D Print Optimization & Multi-Color 3MF Split Settings / 3Dプリント最適化＆色分け3MF設定 |
+| :---: |
+| ![3D Print Optimization and Multi-Color Settings](docs/images/settings_multicolor.jpg) |
+
 ---
 
 ## Features / 主な機能
