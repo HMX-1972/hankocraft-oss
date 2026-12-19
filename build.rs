@@ -29,7 +29,7 @@ fn main() {
 
     if let Ok(st) = status {
         if st.success() && res_path.exists() {
-            println!("cargo:rustc-link-arg-bin=hanko-maker={}", res_path.display());
+            println!("cargo:rustc-link-arg-bin=hankocraft-oss={}", res_path.display());
         }
     }
 }

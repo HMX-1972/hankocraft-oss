@@ -62,9 +62,9 @@ pub fn show_licenses_window(ctx: &Context, open: &mut bool, lang: UiLang) {
                     "1. 同梱日本語フォント (SIL Open Font License 1.1)",
                     "1. Embedded Japanese Fonts (SIL Open Font License 1.1)",
                 ));
-                ui.label("• Shippori Mincho Bold — Copyright 2020 The Shippori Mincho Project Authors (SIL OFL 1.1)");
-                ui.label("• Yuji Syuku Regular — Copyright 2021 The Yuji Project Authors (SIL OFL 1.1)");
-                ui.label("• Zen Maru Gothic Bold — Copyright 2021 The Zen Maru Gothic Project Authors (SIL OFL 1.1)");
+                ui.label("• Shippori Mincho Bold — Copyright 2021 The Shippori Mincho Project Authors (https://github.com/fontdasu/ShipporiMincho) [SIL OFL 1.1]");
+                ui.label("• Yuji Syuku Regular — Copyright 2021 The Yuji Project Authors (https://github.com/Kinutafontfactory/Yuji) [SIL OFL 1.1]");
+                ui.label("• Zen Maru Gothic Bold — Copyright 2021 The Zen Maru Gothic Authors (https://github.com/googlefonts/zen-marugothic) [SIL OFL 1.1]");
                 ui.small(lang.t(
                     "※ カスタムフォント (.ttf/.otf) を読み込んで商用利用する場合は、各フォント提供元の利用規約をご確認ください。",
                     "* When loading external custom fonts (.ttf/.otf) for commercial use, please check each font's license terms.",
@@ -91,7 +91,7 @@ pub fn show_licenses_window(ctx: &Context, open: &mut bool, lang: UiLang) {
                 ));
                 ui.label("• eframe / egui (v0.31) — Copyright (c) Emil Ernerfeldt (MIT OR Apache-2.0)");
                 ui.label("• epaint_default_fonts (v0.31) — MIT OR Apache-2.0 AND OFL-1.1 AND Ubuntu-font-1.0");
-                ui.label("    - Hack Font (MIT), Ubuntu-Light (Ubuntu Font License 1.0), Noto Emoji (SIL OFL 1.1)");
+                ui.label("    - Hack Font (MIT), Ubuntu-Light (Ubuntu Font License 1.0, Copyright Canonical Ltd.), Noto Emoji (SIL OFL 1.1)");
                 ui.label("• ttf-parser (v0.25) — Copyright (c) Yevhenii Reizner (MIT OR Apache-2.0)");
                 ui.label("• i_overlay (v4.5) — Copyright (c) Nail Sharipov (MIT)");
                 ui.label("• earcutr (v0.5) — Copyright (c) Mapbox / earcutr contributors (ISC)");
@@ -124,6 +124,23 @@ pub fn show_licenses_window(ctx: &Context, open: &mut bool, lang: UiLang) {
                 ui.label(lang.t(
                     "• 出力形式: Binary STL / 3MF (3MF Consortium Open Spec) / SVG (W3C)",
                     "• Output Formats: Binary STL / 3MF (3MF Consortium Open Spec) / SVG (W3C)",
+                ));
+
+                ui.add_space(8.0);
+                ui.separator();
+
+                // 4. ご利用上の注意（免責）
+                ui.strong(lang.t(
+                    "4. ご利用上の注意 (Disclaimer)",
+                    "4. Disclaimer & Responsible Use",
+                ));
+                ui.small(lang.t(
+                    "• 本アプリはおみやげ・個人用スタンプ制作を目的としています。公的な印鑑登録（実印）用途には使用できません。",
+                    "• Intended for souvenir and personal hobby stamps only. Not for official Japanese seal registration (Jitsuin).",
+                ));
+                ui.small(lang.t(
+                    "• 他人の印鑑の無断複製や不正使用は法律（私印偽造罪等）で禁止されています。",
+                    "• Unauthorized duplication or misuse of another person's seal is strictly prohibited by law.",
                 ));
             });
         });

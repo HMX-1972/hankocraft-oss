@@ -1,4 +1,6 @@
 > **Created by Gemini Neon** — 本仕様書は Gemini Neon により作成されました。
+>
+> **Note（現行実装との差分）**: 本書は開発開始前の**初期構想時（Phase 0 時点）の仕様書アーカイブ**です。現行の公開実装（`hankocraft-oss`）は、WebView/Tauri ではなく **Pure Rust（`eframe` / `egui`）単一バイナリ構成** を採用し、**音声入力機能は非搭載（完全オフライン・設定不要構成）** となっています。最新の機能一覧は [README.md](../README.md) を参照してください。
 
 # 日本語おみやげハンコ 3Dプリントデータ生成アプリ 仕様書
 

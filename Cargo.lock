@@ -1404,7 +1404,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "hanko-maker"
+name = "hankocraft-oss"
 version = "0.1.0"
 dependencies = [
  "earcutr",

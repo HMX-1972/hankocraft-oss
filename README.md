@@ -36,7 +36,7 @@
   - **Auto-Mirroring**: Automatically mirrors the 3D stamp face so stamped ink reads properly.
   - **Handles**: Ergonomic Tapered Grip (support-free), Straight Cylinder/Pillar, or Plate-Only; optional **Atari** (top 12-o'clock tactile orientation mark).
   - **Printability**: Boldness offset (0.4 mm nozzle compensation) & 3-step root taper for durability.
-  - **Watertight Guarantee**: Built-in manifold verifier ensures 0 boundary edges and 0 non-manifold edges.
+  - **Built-in Mesh Quality Verifier**: Checks boundary and non-manifold edges in real time before exporting (complex Kanji with multi-step taper may occasionally contain minor pinch vertices with 0 boundary edges, which standard slicers handle cleanly).
 - **Multi-Color / Multi-Material Output / マルチカラー・異素材出力**
   - **Single Piece 3MF (`.3mf`)**: Exports a 2-part assembly split at any custom Z height (`Relief Base`, `From Top`, or `From Bottom`) so slicers (Bambu Studio / PrusaSlicer / OrcaSlicer) can assign different colors or filaments (e.g., PLA handle + TPU tip).
   - **Split TPU + PLA Mode**: Exports two separate watertight STLs (`*_face_TPU.stl` & `*_handle_PLA.stl`) with an orientation-locking D-shaped dowel and adjustable clearance.
@@ -49,9 +49,16 @@
 
 ## Quick Start / 使い方
 
+### Supported Platforms / 対応環境
+- **Tested**: Windows 10 / 11 (x64)
+- **macOS / Linux**: Source build is currently untested / experimental.
+
 ### Run Prebuilt Binary (Windows)
-1. Download `hanko-maker.exe` from the [GitHub Releases](../../releases) page.
-2. Double-click `hanko-maker.exe` — no installation or internet connection required.
+1. Download `hankocraft-oss.exe` from the [GitHub Releases](../../releases) page.
+2. Double-click `hankocraft-oss.exe` — no installation or internet connection required.
+
+> **Windows Security Notice (Unsigned Binary) / 未署名バイナリに関する注意**
+> Because release binaries are currently unsigned, **Windows Defender SmartScreen** may show a warning, or **Windows 11 Smart App Control** may block execution of downloaded `.exe` files. If blocked, please verify the source code and build locally from source using the commands below.
 
 ### Build from Source / ソースからビルド
 Requirements: **Rust (1.85+ / Edition 2024)** and **Visual Studio Build Tools (MSVC)** on Windows.
@@ -60,7 +67,7 @@ Requirements: **Rust (1.85+ / Edition 2024)** and **Visual Studio Build Tools (M
 # Run tests (including watertight STL/3MF verification)
 cargo test
 
-# Build standalone portable executable (target/release/hanko-maker.exe)
+# Build standalone portable executable (target/release/hankocraft-oss.exe)
 cargo build --release
 ```
 
@@ -96,6 +103,15 @@ cargo build --release
 ├── assets/fonts/               # Embedded SIL OFL 1.1 Japanese fonts
 └── docs/                       # Specification, development plan, license/patent report
 ```
+
+---
+
+## Disclaimer & Responsible Use / 免責事項・ご利用上の注意
+
+- **Souvenir & Personal Hobby Use Only / おみやげ・個人利用目的**: HankoCraft is designed for souvenir stamps, crafts, and workshops.
+- **Not for Official Seal Registration (Jitsuin) / 公的な印鑑登録（実印）不可**: Under Japanese municipal regulations, stamps made of deformable materials (such as TPU), designs containing icons/symbols, carved white-text styles without outer frames, or Ateji characters differing from official resident records generally **cannot** be registered as an official legal seal (*Jitsuin*).
+- **Do Not Duplicate Others' Seals / 他人の印鑑の複製禁止**: Unauthorized duplication or misuse of another person's seal is a criminal offense (e.g., Article 167 of the Penal Code of Japan). Use only for your own name or authorized personal designs.
+- **Commercial Production / 商用量産時の注意**: Before mass-producing or commercially selling physical stamps (especially split-dowel assemblies) or using external custom fonts, verify third-party font licenses, trademarks, designs, and relevant patents in your jurisdiction.
 
 ---
 

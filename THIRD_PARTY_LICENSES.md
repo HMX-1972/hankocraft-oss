@@ -9,13 +9,13 @@ HankoCraft embeds the following open-source fonts and libraries.
 ## 1. Embedded Japanese Fonts (SIL Open Font License 1.1)
 
 - **Shippori Mincho Bold** (`assets/fonts/ShipporiMincho-Bold.ttf`)
-  - Copyright 2020 The Shippori Mincho Project Authors
+  - Copyright 2021 The Shippori Mincho Project Authors (https://github.com/fontdasu/ShipporiMincho)
   - License: SIL Open Font License 1.1
 - **Yuji Syuku Regular** (`assets/fonts/YujiSyuku-Regular.ttf`)
-  - Copyright 2021 The Yuji Project Authors
+  - Copyright 2021 The Yuji Project Authors (https://github.com/Kinutafontfactory/Yuji)
   - License: SIL Open Font License 1.1
 - **Zen Maru Gothic Bold** (`assets/fonts/ZenMaruGothic-Bold.ttf`)
-  - Copyright 2021 The Zen Maru Gothic Project Authors
+  - Copyright 2021 The Zen Maru Gothic Authors (https://github.com/googlefonts/zen-marugothic)
   - License: SIL Open Font License 1.1
 
 ### SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
@@ -118,4 +118,8 @@ DEALINGS IN THE SOFTWARE.
 | `earcutr` | 0.5.0 | `ISC` | Copyright (c) Mapbox / earcutr contributors |
 | `rfd` | 0.15.4 | `MIT` | Copyright (c) PolyMeilex |
 
-All 188 transitive dependencies for `x86_64-pc-windows-msvc` are licensed under permissive licenses (`MIT`, `Apache-2.0`, `ISC`, `BSD-2-Clause`, `BSD-3-Clause`, `Zlib`, `Unicode-3.0`, `BSL-1.0`, `0BSD`, `CC0-1.0`, `Unlicense`). See `Cargo.lock` and [docs/license_and_patent_report.md](docs/license_and_patent_report.md) for the full audit summary.
+All 188 transitive dependencies for `x86_64-pc-windows-msvc` have permissive license expressions in `cargo metadata` (`MIT`, `Apache-2.0`, `ISC`, `BSD-2-Clause`, `BSD-3-Clause`, `Zlib`, `Unicode-3.0`, `BSL-1.0`, `0BSD`, `CC0-1.0`, `Unlicense`). See `Cargo.lock` and [docs/license_and_patent_report.md](docs/license_and_patent_report.md) for the audit summary.
+
+### Ubuntu Font License 1.0 (via `epaint_default_fonts`)
+
+The default UI font bundle in `epaint_default_fonts` includes `Ubuntu-Light`, licensed under the **Ubuntu Font License Version 1.0** (Copyright 2010, 2011 Canonical Ltd.). Full license text: https://ubuntu.com/legal/font-licence

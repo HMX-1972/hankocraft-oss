@@ -1,9 +1,13 @@
 # Created by Gemini Neon
 [package]
-name = "hanko-maker"
+name = "hankocraft-oss"
 version = "0.1.0"
 edition = "2024"
-description = "Japanese Souvenir Hanko (Stamp) 3D Print STL Generator"
+description = "Japanese Souvenir Hanko (Stamp) 3D Print STL/3MF Generator"
+license = "MIT"
+repository = "https://github.com/HMX-1972/hankocraft-oss"
+readme = "README.md"
+keywords = ["hanko", "stamp", "3d-printing", "stl", "3mf"]
 
 [dependencies]
 eframe = "0.31"

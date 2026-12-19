@@ -1091,12 +1091,36 @@ impl eframe::App for HankoApp {
                                 .as_ref()
                                 .map(|q| q.is_watertight)
                                 .unwrap_or(true);
+                        let all_closed = out.primary_quality.boundary_edges == 0
+                            && out
+                                .handle_quality
+                                .as_ref()
+                                .map(|q| q.boundary_edges == 0)
+                                .unwrap_or(true)
+                            && out
+                                .color_lower_quality
+                                .as_ref()
+                                .map(|q| q.boundary_edges == 0)
+                                .unwrap_or(true)
+                            && out
+                                .color_upper_quality
+                                .as_ref()
+                                .map(|q| q.boundary_edges == 0)
+                                .unwrap_or(true);
                         if all_ok {
                             ui.colored_label(
                                 egui::Color32::from_rgb(46, 170, 90),
                                 lang.t(
                                     "✓ Watertight OK (スライサーエラーなし)",
                                     "✓ Watertight OK (Ready for Slicer)",
+                                ),
+                            );
+                        } else if all_closed {
+                            ui.colored_label(
+                                egui::Color32::from_rgb(200, 140, 30),
+                                lang.t(
+                                    "△ 閉曲面 OK (微小な接触点あり / 通常印刷可)",
+                                    "△ Closed mesh (minor pinch vertices; printable)",
                                 ),
                             );
                         } else {
